@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "server",
+  "dolt_database": "tienlenmiennam",
+  "project_id": "eee4c6a8-b4b3-47a5-9e51-93d2a1f4d16d"
+}
